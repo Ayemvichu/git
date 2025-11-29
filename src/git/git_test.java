@@ -6,6 +6,7 @@ public class git_test {
 		// TODO Auto-generated method stub
 		
 		System.out.println("Hi");
+		System.out.println("updated");
 
 	}
 
